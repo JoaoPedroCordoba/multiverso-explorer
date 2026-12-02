@@ -1,0 +1,17 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+*.iml
+.idea/
+.vscode/
+.flutter/
+coverage/
+
+# Android/iOS generated files
+android/.gradle/
+ios/Flutter/.last_build_id
